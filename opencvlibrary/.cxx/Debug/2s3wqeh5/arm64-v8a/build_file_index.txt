@@ -1,1 +1,0 @@
-/Users/albertsnow/WorkSpace/GraphicDemo/opencvlibrary/CMakeLists.txt

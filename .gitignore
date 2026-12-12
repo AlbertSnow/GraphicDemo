@@ -6,4 +6,6 @@
 /build
 /captures
 .externalNativeBuild
-.idea/**
+.cxx
+app/.cxx
+opencvlibrary/.cxx
