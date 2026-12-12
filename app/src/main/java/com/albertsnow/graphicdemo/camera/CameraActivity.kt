@@ -22,12 +22,11 @@ import com.albertsnow.graphicdemo.opengl.utils.CameraUtils
 import com.albertsnow.graphicdemo.opengl.utils.PermissionHelper
 import java.io.IOException
 
-
 class CameraActivity : Activity(), SurfaceHolder.Callback, SurfaceTexture.OnFrameAvailableListener,
         CameraTextureGLProgram.CameraGlCallBack {
 
     private val TAG : String = "CameraActivity"
-    private var VIDEO_WIDTH = 0  // dimensions for 720p video
+    private var VIDEO_WIDTH = 0
     private var VIDEO_HEIGHT = 0
     private val DESIRED_PREVIEW_FPS = 15
 
@@ -66,11 +65,8 @@ class CameraActivity : Activity(), SurfaceHolder.Callback, SurfaceTexture.OnFram
             PermissionHelper.requestCameraPermission(this, false)
         } else {
             if (mCamera == null) {
-                // Ideally, the frames from the camera are at the same resolution as the input to
-                // the video encoder so we don't have to scale.
                 openCamera(VIDEO_WIDTH, VIDEO_HEIGHT, DESIRED_PREVIEW_FPS)
             }
-//            startPreview()
         }
     }
 
@@ -108,7 +104,7 @@ class CameraActivity : Activity(), SurfaceHolder.Callback, SurfaceTexture.OnFram
             }
         }
         if (mCamera == null) {
-            mCamera = Camera.open()    // opens first back-facing camera
+            mCamera = Camera.open()
         }
         if (mCamera == null) {
             throw RuntimeException("Unable to open camera")
@@ -120,8 +116,6 @@ class CameraActivity : Activity(), SurfaceHolder.Callback, SurfaceTexture.OnFram
         LogUtil.i(TAG, "desire size width: $desiredWidth height： $desiredHeight")
         LogUtil.i(TAG, "preview size width: ${parms.previewSize.width} height： ${parms.previewSize.height}")
 
-        // Give the camera a hint that we're recording video.  This can have a big
-        // impact on frame rate.
         parms.setRecordingHint(true)
 
         mCamera!!.setParameters(parms)
@@ -129,12 +123,6 @@ class CameraActivity : Activity(), SurfaceHolder.Callback, SurfaceTexture.OnFram
         cameraRotation = getCameraOrientation(this).toFloat()
     }
 
-
-
-
-    /**
-     * Stops camera preview, and releases the camera to the system.
-     */
     private fun releaseCamera() {
         if (mCamera != null) {
             mCamera!!.stopPreview()
@@ -144,25 +132,23 @@ class CameraActivity : Activity(), SurfaceHolder.Callback, SurfaceTexture.OnFram
         }
     }
 
-    override fun surfaceChanged(holder: SurfaceHolder?, format: Int, width: Int, height: Int) {
+    override fun surfaceChanged(holder: SurfaceHolder, format: Int, width: Int, height: Int) {
         Log.d(TAG, "surfaceChanged fmt=" + format + " size=" + width + "x" + height +
                 " holder=" + holder)
         render.onSurfaceChanged(width, height)
     }
 
-    override fun surfaceDestroyed(holder: SurfaceHolder?) {
+    override fun surfaceDestroyed(holder: SurfaceHolder) {
         Log.d(TAG, "surfaceDestroyed holder=$holder")
-//        render.ons
     }
-
 
     private lateinit var mEglCore: EglCore
 
     private lateinit var mDisplaySurface: WindowSurface
 
-    override fun surfaceCreated(holder: SurfaceHolder?) {
+    override fun surfaceCreated(holder: SurfaceHolder) {
         mEglCore = EglCore(null, EglCore.FLAG_RECORDABLE)
-        mDisplaySurface = WindowSurface(mEglCore, holder?.surface, false)
+        mDisplaySurface = WindowSurface(mEglCore, holder.surface, false)
         mDisplaySurface.makeCurrent()
 
         render.onSurfaceCreated()
@@ -173,10 +159,8 @@ class CameraActivity : Activity(), SurfaceHolder.Callback, SurfaceTexture.OnFram
         LogUtil.debug("Thread surfaceCreated: ${Thread.currentThread().name}")
     }
 
-    override fun onFrameAvailable(surfaceTexture: SurfaceTexture?) {
-            drawFrame()
-//        mCameraTexture.updateTexImage()
-//        mCameraTexture.getTransformMatrix(mTmpMatrix)
+    override fun onFrameAvailable(surfaceTexture: SurfaceTexture) {
+        drawFrame()
     }
 
     override fun onRequestPermissionsResult(requestCode: Int, permissions: Array<String>, grantResults: IntArray) {
@@ -191,23 +175,8 @@ class CameraActivity : Activity(), SurfaceHolder.Callback, SurfaceTexture.OnFram
         }
     }
 
-    /**
-     * Draws a frame onto the SurfaceView and the encoder surface.
-     *
-     *
-     * This will be called whenever we get a new preview frame from the camera.  This runs
-     * on the UI thread, which ordinarily isn't a great idea -- you really want heavy work
-     * to be on a different thread -- but we're really just throwing a few things at the GPU.
-     * The upside is that we don't have to worry about managing state changes between threads.
-     *
-     *
-     * If there was a pending frame available notification when we shut down, we might get
-     * here after onPause().
-     */
     private fun drawFrame() {
-        // Latch the next frame from the camera.
         if (mEglCore == null) {
-
             return
         }
 
@@ -222,11 +191,9 @@ class CameraActivity : Activity(), SurfaceHolder.Callback, SurfaceTexture.OnFram
         LogUtil.debug("Thread drawFrame: ${Thread.currentThread().name}")
     }
 
-
     override fun onCapture(frame: Bitmap) {
         runOnUiThread {
             frameImageView?.setImageBitmap(frame)
         }
     }
-
 }

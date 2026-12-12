@@ -18,7 +18,9 @@ import android.view.View;
 import android.view.ViewConfiguration;
 import android.widget.ImageView;
 
-public class TouchScaleImageView extends android.support.v7.widget.AppCompatImageView {
+import androidx.appcompat.widget.AppCompatImageView;
+
+public class TouchScaleImageView extends AppCompatImageView {
 
     protected Matrix mImgMatrix;
 

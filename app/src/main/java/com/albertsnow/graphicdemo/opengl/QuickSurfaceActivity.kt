@@ -1,7 +1,6 @@
 package com.albertsnow.graphicdemo.opengl
 
 import android.app.Activity
-import android.opengl.GLES10
 import android.opengl.GLES20
 import android.os.Bundle
 import android.util.Log
@@ -33,14 +32,12 @@ class QuickSurfaceActivity : Activity(), SurfaceHolder.Callback {
         mySurfaceView.holder.addCallback(this)
     }
 
-
     override fun onPause() {
         super.onPause()
         if (mBounceThread != null) {
             stopBouncing()
         }
     }
-
 
     private fun clickBounce(): Unit {
         if (mBounceThread == null) {
@@ -72,7 +69,7 @@ class QuickSurfaceActivity : Activity(), SurfaceHolder.Callback {
             }
         }
 
-        mBouncing = true;
+        mBouncing = true
         mBounceThread?.name = "Bouncer"
         mBounceThread?.start()
     }
@@ -104,15 +101,13 @@ class QuickSurfaceActivity : Activity(), SurfaceHolder.Callback {
         eglCore.release()
     }
 
-    override fun surfaceChanged(holder: SurfaceHolder?, format: Int, width: Int, height: Int) {
-        drawSomething(holder!!.surface, 1)
+    override fun surfaceChanged(holder: SurfaceHolder, format: Int, width: Int, height: Int) {
+        drawSomething(holder.surface, 1)
     }
 
-    override fun surfaceDestroyed(holder: SurfaceHolder?) {
+    override fun surfaceDestroyed(holder: SurfaceHolder) {
     }
 
-    override fun surfaceCreated(holder: SurfaceHolder?) {
+    override fun surfaceCreated(holder: SurfaceHolder) {
     }
-
-
 }

@@ -1,0 +1,52 @@
+{
+  "buildFiles": [
+    "/Users/albertsnow/WorkSpace/GraphicDemo/app/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/albertsnow/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/albertsnow/WorkSpace/GraphicDemo/app/.cxx/Debug/4k2l2w5r/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/albertsnow/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/albertsnow/WorkSpace/GraphicDemo/app/.cxx/Debug/4k2l2w5r/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "NativeException::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "NativeException",
+      "output": "/Users/albertsnow/WorkSpace/GraphicDemo/app/build/intermediates/cxx/Debug/4k2l2w5r/obj/x86_64/libNativeException.so",
+      "runtimeFiles": []
+    },
+    "my_looper::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "my_looper",
+      "output": "/Users/albertsnow/WorkSpace/GraphicDemo/app/build/intermediates/cxx/Debug/4k2l2w5r/obj/x86_64/libmy_looper.so",
+      "runtimeFiles": []
+    },
+    "test_jni::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "test_jni",
+      "output": "/Users/albertsnow/WorkSpace/GraphicDemo/app/build/intermediates/cxx/Debug/4k2l2w5r/obj/x86_64/libtest_jni.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/albertsnow/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/albertsnow/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

@@ -3,10 +3,10 @@ package com.albertsnow.graphicdemo;
 import android.Manifest;
 import android.content.pm.PackageManager;
 import android.os.Bundle;
-import android.support.annotation.Nullable;
-import android.support.v4.app.ActivityCompat;
-import android.support.v4.content.ContextCompat;
-import android.support.v7.app.AppCompatActivity;
+import androidx.annotation.Nullable;
+import androidx.core.app.ActivityCompat;
+import androidx.core.content.ContextCompat;
+import androidx.appcompat.app.AppCompatActivity;
 import android.view.View;
 
 public class SecondActivity extends AppCompatActivity implements View.OnClickListener {
@@ -17,7 +17,6 @@ public class SecondActivity extends AppCompatActivity implements View.OnClickLis
         System.loadLibrary("native-lib");
         System.loadLibrary("OcrGroup");
     }
-
 
     @Override
     protected void onCreate(@Nullable Bundle savedInstanceState) {
@@ -40,7 +39,6 @@ public class SecondActivity extends AppCompatActivity implements View.OnClickLis
                     new String[]{Manifest.permission.WRITE_EXTERNAL_STORAGE},
                     MY_PERMISSIONS_REQUEST_WRITE_EXTERNAL_STORAGE);
         }
-
     }
 
     native void testBuild(TestJNI[] testJNIS);
@@ -65,29 +63,23 @@ public class SecondActivity extends AppCompatActivity implements View.OnClickLis
 
     @Override
     public void onClick(View v) {
-        switch (v.getId()) {
-            case R.id.main_malloc_btn:
-                mallocInt();
-                break;
-            case R.id.main_write_file_btn:
-                writeFile();
-                break;
-            case R.id.main_read_file_btn:
-                readFile();
-                break;
-            case R.id.main_test_build_btn:
-                int i = 6;
-                TestJNI[] testJNIS = new TestJNI[i];
-                while(i-- > 0) {
-                    TestJNI item= new TestJNI();
-                    item.testField = i;
-                    item.groupId = i + 10;
-
-                    testJNIS[i] = item;
-                }
-
-                testBuild(testJNIS);
-                break;
+        int id = v.getId();
+        if (id == R.id.main_malloc_btn) {
+            mallocInt();
+        } else if (id == R.id.main_write_file_btn) {
+            writeFile();
+        } else if (id == R.id.main_read_file_btn) {
+            readFile();
+        } else if (id == R.id.main_test_build_btn) {
+            int i = 6;
+            TestJNI[] testJNIS = new TestJNI[i];
+            while (i-- > 0) {
+                TestJNI item = new TestJNI();
+                item.testField = i;
+                item.groupId = i + 10;
+                testJNIS[i] = item;
+            }
+            testBuild(testJNIS);
         }
     }
 }

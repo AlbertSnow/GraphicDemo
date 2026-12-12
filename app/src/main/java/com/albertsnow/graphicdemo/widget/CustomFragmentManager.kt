@@ -1,11 +1,10 @@
 package com.albertsnow.graphicdemo.widget
 
-import android.support.v4.app.Fragment
-import android.support.v4.app.FragmentActivity
+import androidx.fragment.app.Fragment
+import androidx.fragment.app.FragmentActivity
 import com.albertsnow.graphicdemo.R
 
 class CustomFragmentManager<T> {
-
 
     fun initFragment(activity: FragmentActivity, createFun: ()-> Fragment) {
         with(activity) {
@@ -19,6 +18,4 @@ class CustomFragmentManager<T> {
             }
         }
     }
-
-
 }

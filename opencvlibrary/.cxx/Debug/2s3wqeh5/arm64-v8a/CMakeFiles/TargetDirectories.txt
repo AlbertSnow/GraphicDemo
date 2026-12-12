@@ -1,0 +1,3 @@
+/Users/albertsnow/WorkSpace/GraphicDemo/opencvlibrary/.cxx/Debug/2s3wqeh5/arm64-v8a/CMakeFiles/graphic.dir
+/Users/albertsnow/WorkSpace/GraphicDemo/opencvlibrary/.cxx/Debug/2s3wqeh5/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/albertsnow/WorkSpace/GraphicDemo/opencvlibrary/.cxx/Debug/2s3wqeh5/arm64-v8a/CMakeFiles/rebuild_cache.dir

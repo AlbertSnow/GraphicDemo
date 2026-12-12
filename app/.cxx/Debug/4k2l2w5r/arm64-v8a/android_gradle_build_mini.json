@@ -1,0 +1,39 @@
+{
+  "buildFiles": [
+    "/Users/albertsnow/WorkSpace/GraphicDemo/app/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/albertsnow/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/albertsnow/WorkSpace/GraphicDemo/app/.cxx/Debug/4k2l2w5r/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/albertsnow/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/albertsnow/WorkSpace/GraphicDemo/app/.cxx/Debug/4k2l2w5r/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "NativeException::@6890427a1f51a3e7e1df": {
+      "artifactName": "NativeException",
+      "abi": "arm64-v8a",
+      "output": "/Users/albertsnow/WorkSpace/GraphicDemo/app/build/intermediates/cxx/Debug/4k2l2w5r/obj/arm64-v8a/libNativeException.so",
+      "runtimeFiles": []
+    },
+    "my_looper::@6890427a1f51a3e7e1df": {
+      "artifactName": "my_looper",
+      "abi": "arm64-v8a",
+      "output": "/Users/albertsnow/WorkSpace/GraphicDemo/app/build/intermediates/cxx/Debug/4k2l2w5r/obj/arm64-v8a/libmy_looper.so",
+      "runtimeFiles": []
+    },
+    "test_jni::@6890427a1f51a3e7e1df": {
+      "artifactName": "test_jni",
+      "abi": "arm64-v8a",
+      "output": "/Users/albertsnow/WorkSpace/GraphicDemo/app/build/intermediates/cxx/Debug/4k2l2w5r/obj/arm64-v8a/libtest_jni.so",
+      "runtimeFiles": []
+    }
+  }
+}

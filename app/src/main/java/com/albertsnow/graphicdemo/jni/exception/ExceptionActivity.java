@@ -2,7 +2,7 @@ package com.albertsnow.graphicdemo.jni.exception;
 
 import android.app.Activity;
 import android.os.Bundle;
-import android.support.annotation.Nullable;
+import androidx.annotation.Nullable;
 import android.util.Log;
 import android.view.View;
 
@@ -19,13 +19,11 @@ public class ExceptionActivity extends Activity {
     }
     TestException exception = new TestException();
 
-
     private void initView() {
         findViewById(R.id.make_exception).setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 exception.testException("Just Test Exception");
-
                 Log.i("ExceptionActivity", "receive some inoiooooooooo");
             }
         });

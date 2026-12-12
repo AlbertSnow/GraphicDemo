@@ -1,0 +1,5 @@
+/Users/albertsnow/WorkSpace/GraphicDemo/app/.cxx/Debug/4k2l2w5r/x86_64/CMakeFiles/NativeException.dir
+/Users/albertsnow/WorkSpace/GraphicDemo/app/.cxx/Debug/4k2l2w5r/x86_64/CMakeFiles/test_jni.dir
+/Users/albertsnow/WorkSpace/GraphicDemo/app/.cxx/Debug/4k2l2w5r/x86_64/CMakeFiles/my_looper.dir
+/Users/albertsnow/WorkSpace/GraphicDemo/app/.cxx/Debug/4k2l2w5r/x86_64/CMakeFiles/edit_cache.dir
+/Users/albertsnow/WorkSpace/GraphicDemo/app/.cxx/Debug/4k2l2w5r/x86_64/CMakeFiles/rebuild_cache.dir

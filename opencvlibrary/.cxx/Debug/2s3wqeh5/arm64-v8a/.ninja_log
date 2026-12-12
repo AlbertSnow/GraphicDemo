@@ -1,0 +1,5 @@
+# ninja log v5
+0	88	1797038980984838267	CMakeFiles/graphic.dir/src/main/cpp/com/albert/opencvlibrary/DebugUtils.cpp.o	1e214a71ae8a0c44
+1	3711	1797038984594034976	CMakeFiles/graphic.dir/src/main/cpp/com/albert/opencvlibrary/filter.cpp.o	28029231e1b289ee
+0	3794	1797038984679305548	CMakeFiles/graphic.dir/src/main/cpp/com/albert/opencvlibrary/PictureUtils.cpp.o	d3912e5f6c0c5053
+3794	3991	1797038984883359585	../../../../build/intermediates/cxx/Debug/2s3wqeh5/obj/arm64-v8a/libgraphic.so	df3964dea4c581c3

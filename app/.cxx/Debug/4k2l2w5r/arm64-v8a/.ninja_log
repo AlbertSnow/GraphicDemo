@@ -1,0 +1,8 @@
+# ninja log v5
+0	564	1797038976890884008	CMakeFiles/test_jni.dir/src/main/cpp/com_albertsnow_graphicdemo_jni_TestJNI.cpp.o	96d69a14edecd72e
+3	566	1797038976890855099	CMakeFiles/my_looper.dir/src/main/cpp/com_albertsnow_graphicdemo_looper_MyLooper.cpp.o	6c0fe38faf39bd8f
+1	591	1797038976921037167	CMakeFiles/NativeException.dir/src/main/cpp/com_albertsnow_graphicdemo_jni_exception_TestException.cpp.o	e550b1f98f083dd6
+1	683	1797038977015442878	CMakeFiles/my_looper.dir/src/main/cpp/loop/MyLooper.cpp.o	b30023e916b235ab
+591	1140	1797038977457533558	../../../../build/intermediates/cxx/Debug/4k2l2w5r/obj/arm64-v8a/libNativeException.so	25f42f6332bb8bdd
+685	1140	1797038977457748652	../../../../build/intermediates/cxx/Debug/4k2l2w5r/obj/arm64-v8a/libmy_looper.so	d125c94feb651c3e
+565	1142	1797038977457626165	../../../../build/intermediates/cxx/Debug/4k2l2w5r/obj/arm64-v8a/libtest_jni.so	c5485637cc795566

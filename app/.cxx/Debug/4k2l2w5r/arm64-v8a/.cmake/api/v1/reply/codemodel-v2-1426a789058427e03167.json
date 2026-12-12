@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "NativeException",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "NativeException::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-NativeException-Debug-d4d5216234b5215e83e2.json",
+					"name" : "NativeException",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "my_looper::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-my_looper-Debug-d22856ddf2ae383fc27c.json",
+					"name" : "my_looper",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_jni::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_jni-Debug-89792ca98d216084321c.json",
+					"name" : "test_jni",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/albertsnow/WorkSpace/GraphicDemo/app/.cxx/Debug/4k2l2w5r/arm64-v8a",
+		"source" : "/Users/albertsnow/WorkSpace/GraphicDemo/app"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
