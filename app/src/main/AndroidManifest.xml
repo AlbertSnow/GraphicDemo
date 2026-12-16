@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.CAMERA" />
 
@@ -46,6 +47,12 @@
         <activity android:name=".MainActivity" />
         <activity android:name=".SecondActivity" />
         <activity android:name=".jni.exception.ExceptionActivity" />
+        <activity
+            android:name=".component.FourComponentActivity"
+            android:label="@string/title_activity_four_component" />
+        <service
+            android:name=".component.HelloRemoteService"
+            android:exported="false" />
         <activity android:name=".opengl.MultiTextureActivity" />
         <activity android:name=".opengl.transform.TransformActivity" />
         <activity

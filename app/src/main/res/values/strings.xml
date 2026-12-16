@@ -24,8 +24,16 @@
         <item>View</item>
         <item>Looper</item>
         <item>Check Permission</item>
+        <item>四大组件测试</item>
     </string-array>
     <string name="title_activity_widget">WidgetActivity</string>
+    <string name="title_activity_four_component">四大组件测试</string>
+    <string name="four_component_activity">Activity</string>
+    <string name="four_component_service_connect">连接 Service</string>
+    <string name="four_component_service_disconnect">断开 Service</string>
+    <string name="four_component_service_connected">断开 Service：%1$s</string>
+    <string name="four_component_receiver">BroadcastReceiver</string>
+    <string name="four_component_provider">ContentProvider</string>
 
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>

@@ -16,6 +16,7 @@ import android.widget.Toast;
 
 import com.albertsnow.graphicdemo.MainActivity;
 import com.albertsnow.graphicdemo.R;
+import com.albertsnow.graphicdemo.component.FourComponentActivity;
 import com.albertsnow.graphicdemo.jni.exception.ExceptionActivity;
 import com.albertsnow.graphicdemo.looper.LooperActivity;
 import com.albertsnow.graphicdemo.opencv.OpenCVActivity;
@@ -73,6 +74,9 @@ public class HomeActivity extends ListActivity {
             case 5:
                 handlePermission();
                 jumpActivity = false;
+                break;
+            case 6:
+                intent.setClass(this, FourComponentActivity.class);
                 break;
             default:
                 jumpActivity = false;

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".component.FourComponentActivity">
+
+    <Button
+        android:id="@+id/btn_component_activity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/four_component_activity"
+        android:clickable="false"
+        android:textAllCaps="false" />
+
+    <Button
+        android:id="@+id/btn_component_receiver"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/four_component_receiver"
+        android:clickable="false"
+        android:textAllCaps="false" />
+
+    <Button
+        android:id="@+id/btn_component_provider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/four_component_provider"
+        android:clickable="false"
+        android:textAllCaps="false" />
+
+    <Button
+        android:id="@+id/btn_component_service"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/four_component_service_connect"
+        android:textAllCaps="false" />
+
+</LinearLayout>
