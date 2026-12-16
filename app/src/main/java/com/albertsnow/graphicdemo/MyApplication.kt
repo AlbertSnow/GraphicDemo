@@ -20,7 +20,6 @@ class MyApplication : Application() {
 
     override fun onCreate() {
         super.onCreate()
-        com.albertsnow.graphicdemo.jni.TestJNI().seeHello()
         registerActivityLifecycleCallbacks(object: ActivityLifecycleCallbacks {
             override fun onActivityPaused(activity: Activity) {
                 Log.d(TAG_DEFAULT, "onActivityPaused: ${activity.javaClass.name}")
