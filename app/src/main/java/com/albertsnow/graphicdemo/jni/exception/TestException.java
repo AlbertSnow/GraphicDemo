@@ -25,5 +25,7 @@ public class TestException {
         int i = 1 / 0;
     }
 
+    public native void catchANR();
+
 
 }

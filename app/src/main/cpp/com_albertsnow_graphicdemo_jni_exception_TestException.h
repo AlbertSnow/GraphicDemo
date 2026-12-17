@@ -17,6 +17,9 @@ extern "C" {
 JNIEXPORT void JNICALL Java_com_albertsnow_graphicdemo_jni_TestException_testException (JNIEnv *env,
         jobject thisObj, jstring msg);
 
+JNIEXPORT void JNICALL Java_com_albertsnow_graphicdemo_jni_exception_TestException_catchANR(
+        JNIEnv *env, jobject thiz);
+
 #ifdef __cplusplus
 }
 #endif

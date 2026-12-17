@@ -16,6 +16,7 @@ public class ExceptionActivity extends Activity {
         setContentView(R.layout.activity_exception);
 
         initView();
+        exception.catchANR();
     }
     TestException exception = new TestException();
 
